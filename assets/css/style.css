@@ -212,6 +212,14 @@ fieldset{border:0}
 .content-prose td{color:var(--txt-2)}
 .content-prose strong{color:var(--txt)}
 
+.sources-sec{padding:10px 0 0}
+.sources-box{max-width:860px;margin:0 auto;padding:26px 28px}
+.sources-box h2{font-size:1.25rem;font-weight:800;margin-bottom:10px;letter-spacing:-.3px}
+.sources-box p{color:var(--txt-2);margin-bottom:12px}
+.sources-box ul{color:var(--txt-2);margin:0 0 12px 22px}
+.sources-box li{margin-bottom:6px}
+.sources-meta{font-size:.85rem;color:var(--txt-3)}
+
 /* ---- FAQ ---- */
 .faq-list{max-width:860px;margin:0 auto;display:flex;flex-direction:column;gap:12px}
 .faq-item{border-radius:var(--radius-s);overflow:hidden}
