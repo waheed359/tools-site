@@ -8,7 +8,7 @@
   <meta name="keywords" content="budget planner, 50 30 20 rule calculator, monthly budget calculator, budgeting tool free">
   <link rel="canonical" href="https://aimoneytools.pro/tools/budget-planner.html">
   <meta name="robots" content="index, follow, max-image-preview:large">
-  <meta name="theme-color" content="#060818">
+  <meta name="theme-color" content="#047857">
   <meta property="og:site_name" content="AI Money Tools">
   <meta property="og:type" content="website">
   <meta property="og:title" content="Free Budget Planner & 50/30/20 Calculator | AI Money Tools">
@@ -21,7 +21,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="../assets/css/style.css?v=6">
+  <link rel="stylesheet" href="../assets/css/style.css?v=7">
   <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "Budget Planner", "url": "https://aimoneytools.pro/tools/budget-planner.html", "description": "Free monthly budget planner. Enter your income and spending, see it benchmarked against the 50/30/20 rule, find your surplus and get a personalised savings target. Private, no sign-up.", "applicationCategory": "FinanceApplication", "operatingSystem": "Any", "browserRequirements": "Requires JavaScript", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "provider": {"@type": "Organization", "name": "AI Money Tools", "url": "https://aimoneytools.pro"}}</script>
   <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://aimoneytools.pro/"}, {"@type": "ListItem", "position": 2, "name": "Finance", "item": "https://aimoneytools.pro/index.html#finance"}, {"@type": "ListItem", "position": 3, "name": "Budget Planner", "item": "https://aimoneytools.pro/tools/budget-planner.html"}]}</script>
   <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Should I use gross or take-home income for the 50/30/20 rule?", "acceptedAnswer": {"@type": "Answer", "text": "Take-home (after-tax) income. Tax is already gone before you can allocate anything, so the rule only makes sense applied to the money that actually reaches your account."}}, {"@type": "Question", "name": "Are debt payments a need or savings?", "acceptedAnswer": {"@type": "Answer", "text": "Minimum payments are a need — you must make them. Anything above the minimum counts in the 20% savings-and-debt bucket, because it's building your net worth just like saving does."}}, {"@type": "Question", "name": "What if my needs are more than 50% of income?", "acceptedAnswer": {"@type": "Answer", "text": "Common in high-cost cities. Trim wants to protect at least some saving, and work on the structural fixes — housing costs, transport, insurance renewals. Even 10% saved consistently builds real money."}}, {"@type": "Question", "name": "How big should my emergency fund be?", "acceptedAnswer": {"@type": "Answer", "text": "Three to six months of essential spending (your needs figure, not total income). Lean toward six months if you're self-employed, the sole earner, or in a volatile industry."}}, {"@type": "Question", "name": "Is my budget data stored anywhere?", "acceptedAnswer": {"@type": "Answer", "text": "No. The calculation runs entirely in your browser — nothing you enter is transmitted, stored or seen by anyone."}}]}</script>
@@ -226,8 +226,8 @@ function calcBudget(){
   }
   var bar='<div class="bar-wrap" aria-hidden="true">'
     +'<div class="bar-seg" style="width:'+Math.min(100,p(needs))+'%;background:#5eead4"></div>'
-    +'<div class="bar-seg" style="width:'+Math.min(100-Math.min(100,p(needs)),p(wants))+'%;background:#f472b6"></div>'
-    +'<div class="bar-seg" style="width:'+Math.max(0,Math.min(100,p(save)))+'%;background:#818cf8"></div></div>'
+    +'<div class="bar-seg" style="width:'+Math.min(100-Math.min(100,p(needs)),p(wants))+'%;background:#dc2626"></div>'
+    +'<div class="bar-seg" style="width:'+Math.max(0,Math.min(100,p(save)))+'%;background:#059669"></div></div>'
     +'<p style="font-size:.8rem;color:var(--txt-3)">🟢 Needs '+p(needs).toFixed(0)+'% · 🩷 Wants '+p(wants).toFixed(0)+'% · 🔵 Saving &amp; debt '+p(save).toFixed(0)+'%</p>';
   var out='<div class="res-grid">'
     +'<div class="res-card hero-val"><div class="lbl">Unallocated each month</div><div class="val '+(left<0?'bad':'')+'">'+(left<0?'−':'')+AMT.money(left)+'</div></div>'
