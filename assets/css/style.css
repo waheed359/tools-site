@@ -472,3 +472,17 @@ a:hover{color:#ffc600}
 /* Design 13 — nav/badge navy */
 .nav-links a.active{background:rgba(0,26,62,.9)!important;color:#00d4ff!important;border:1px solid rgba(0,212,255,.4)}
 .badge,.pill,.eyebrow-pill{background:rgba(0,26,62,.85)!important;border:1px solid rgba(0,212,255,.45)!important;color:#00d4ff!important}
+
+/* Design 14 — exact palette #FFC700 #009AFF white */
+:root{--amber:#FFC700;--blue:#009AFF;--white:#FFFFFF}
+.btn-grad,.btn-primary,.filter-btn.active,.chip.active,button.active{background:#FFC700!important;color:#000!important;box-shadow:0 10px 35px rgba(255,199,0,.4)!important}
+.btn-ghost,.btn-outline{border-color:#009AFF!important;color:#009AFF!important}
+.btn-ghost:hover,.btn-outline:hover{background:#009AFF!important;color:#FFFFFF!important}
+.eyebrow,.cat,.site-footer h4,.footer h4{color:#009AFF!important}
+a{color:#009AFF}a:hover{color:#FFC700}
+.grad-text,.hl{background:linear-gradient(90deg,#009AFF,#FFC700);-webkit-background-clip:text;background-clip:text;color:transparent!important}
+.tool-card:hover,details:hover{border-color:#009AFF!important;box-shadow:0 0 25px rgba(0,154,255,.3)!important}
+.result strong,.big-num{color:#FFC700!important}
+summary::after{color:#009AFF!important}
+.nav-links a.active{color:#009AFF!important;border-color:#009AFF!important}
+::selection{background:#FFC700;color:#000}
