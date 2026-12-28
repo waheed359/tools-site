@@ -486,3 +486,9 @@ a{color:#009AFF}a:hover{color:#FFC700}
 summary::after{color:#009AFF!important}
 .nav-links a.active{color:#009AFF!important;border-color:#009AFF!important}
 ::selection{background:#FFC700;color:#000}
+
+/* Design 15 — nav hover yellow, compact FAQ, anchor offset */
+.nav-links a:hover{color:#FFC700!important}
+details{padding:14px 22px!important;margin-bottom:12px!important}
+summary{padding:4px 0!important}
+section[id]{scroll-margin-top:110px}
