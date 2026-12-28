@@ -439,3 +439,18 @@ details{background:rgba(4,10,35,.92)!important;border:1px solid rgba(59,130,246,
 summary{font-weight:700;color:#f8fafc;list-style:none;cursor:pointer}
 .prose li::marker{color:#38bdf8}
 .badge,.pill{background:rgba(30,64,175,.35)!important;border:1px solid rgba(56,189,248,.5)!important;color:#38bdf8!important;border-radius:999px}
+
+/* Design 11 — TruPortal exact sampled colors */
+html{background:#000117!important}
+body{background:radial-gradient(1000px 650px at 0% 0%,#003374 0%,#002c69 35%,transparent 65%),radial-gradient(1000px 700px at 100% 30%,#023867 0%,#02315b 35%,transparent 65%),#000117!important;color:#f0f6fc}
+.btn-grad,.btn-primary{background:linear-gradient(90deg,#ffc600,#fabb00,#f6ad00)!important;color:#111!important;box-shadow:0 0 0 4px rgba(255,198,0,.18),0 10px 35px rgba(255,198,0,.35)!important;animation:none!important}
+.btn-grad:hover,.btn-primary:hover{transform:translateY(-2px);box-shadow:0 0 0 6px rgba(255,198,0,.25),0 14px 45px rgba(255,198,0,.5)!important}
+.btn-ghost,.btn-outline{background:#000529!important;border:1px solid #1d6fd1!important;color:#00d4ff!important}
+.btn-ghost:hover,.btn-outline:hover{background:#001842!important;color:#fff!important;transform:none}
+.cat,.eyebrow{color:#00d4ff!important;letter-spacing:.2em!important}
+.glass,.tool-card{background:#00011f!important;border:1px solid rgba(255,255,255,.08)!important;border-radius:18px;box-shadow:none!important}
+.tool-card:hover{transform:none;border-color:#2f9bff!important;box-shadow:0 0 0 1px rgba(47,155,255,.5),0 0 25px rgba(47,155,255,.25)!important}
+.t-ico{background:#001a3e!important;border:1px solid rgba(0,212,255,.4)!important}
+h1,h2,h3{color:#f0f6fc}
+.grad-text,.hl{background:linear-gradient(90deg,#00cdff,#00acff);-webkit-background-clip:text;background-clip:text;color:transparent!important}
+details{background:#00011f!important;border:1px solid rgba(255,255,255,.08)!important}
