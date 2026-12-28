@@ -401,3 +401,11 @@ a{color:#38b6ff}
 details{background:#0a1433!important;border:1px solid rgba(88,140,255,.22)!important;border-radius:16px}
 summary{color:#fff}
 ::selection{background:#f7c400;color:#050a1f}
+
+/* Design 9b — force navy background everywhere */
+html{background:#050a1f!important}
+body{background:radial-gradient(1100px 650px at 12% 0%,#14408a 0%,transparent 60%),radial-gradient(1100px 750px at 92% 25%,#10356e 0%,transparent 55%),linear-gradient(180deg,#071233,#050a1f 40%,#04081a)!important}
+main,section,.hero,.tool-hero{background:transparent!important}
+.orbs{background:radial-gradient(600px 400px at 20% 10%,rgba(47,143,255,.35),transparent 70%),radial-gradient(700px 500px at 85% 30%,rgba(56,182,255,.22),transparent 70%)!important}
+.hero-card,.calc-card,.panel,.result-box{background:linear-gradient(180deg,#0a1433,#070f2b)!important;border:1px solid rgba(88,140,255,.25)!important}
+.grad-text,.hl{color:#38b6ff!important}
