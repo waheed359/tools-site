@@ -532,5 +532,8 @@ inp.addEventListener('input',calc);calc();})();
 </footer>
 <script src="assets/js/taxdata.js"></script>
 <script src="assets/js/main.js"></script>
-</body>
+<script>
+function amtHash(){var h=location.hash.replace('#','');if(['finance','legal','lifestyle'].includes(h)){var b=document.querySelector('[data-filter="'+h+'"]')||[...document.querySelectorAll('button')].find(x=>x.textContent.toLowerCase().includes(h=='legal'?'legal':h));if(b)b.click();var el=document.getElementById(h)||document.getElementById('tools');if(el)setTimeout(()=>el.scrollIntoView({behavior:'smooth'}),150);}}
+window.addEventListener('hashchange',amtHash);window.addEventListener('load',amtHash);
+</script></body>
 </html>
