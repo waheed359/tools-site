@@ -468,3 +468,7 @@ summary::after{color:#00d4ff!important}
 .bar-fill,.progress-fill{background:linear-gradient(90deg,#00acff,#00d4ff)!important}
 a:hover{color:#ffc600}
 ::selection{background:#ffc600;color:#111}
+
+/* Design 13 — nav/badge navy */
+.nav-links a.active{background:rgba(0,26,62,.9)!important;color:#00d4ff!important;border:1px solid rgba(0,212,255,.4)}
+.badge,.pill,.eyebrow-pill{background:rgba(0,26,62,.85)!important;border:1px solid rgba(0,212,255,.45)!important;color:#00d4ff!important}
