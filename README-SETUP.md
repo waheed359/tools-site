@@ -58,3 +58,4 @@ All thresholds (UK bands, NI, student loans, SDLT, IHT; US brackets, standard de
 - Add Google Analytics 4: paste the GA snippet into the `<head>` blocks (same spot as AdSense).
 - Blog: adding /blog/ articles that link to the tools is the fastest way to grow the organic traffic that makes AdSense pay.
 - If you later move Scotland/Wales property tools, Canada/Australia regions etc., `taxdata.js` + the page generator pattern make that straightforward.
+<!-- Pages redeploy trigger: 2026-12-31 -->
